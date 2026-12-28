@@ -6,10 +6,10 @@ source with `diamaneos kernel build`. The Android build reads them from
 
 ## This build
 
-- Sources: [kernel_qcom-6.18](https://github.com/DiamaneOS/kernel_qcom-6.18) at `3a0c569` and [kernel_common-6.18](https://github.com/DiamaneOS/kernel_common-6.18) at `7e95095`, Linux 6.18.68.
-- Tools: [diamaneos-tools](https://github.com/DiamaneOS/diamaneos-tools) at `8f8642a`, production kernel configuration policy.
+- Sources: [kernel_qcom-6.18](https://github.com/DiamaneOS/kernel_qcom-6.18) at `5e8238d` and [kernel_common-6.18](https://github.com/DiamaneOS/kernel_common-6.18) at `d618c97`, Linux 6.18.70.
+- Tools: [diamaneos-tools](https://github.com/DiamaneOS/diamaneos-tools) at `03f3b11`, production kernel configuration policy.
 - 287 modules (44 left out by policy), 1 device tree, 95 overlays.
-- Built 18 December 2026.
+- Built 28 December 2026.
 
 ## Contents
 
